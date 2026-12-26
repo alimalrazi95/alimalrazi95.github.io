@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "bd.alrazi.scansign",
+      "sha256_cert_fingerprints": [
+        "3B:A4:BC:A8:FE:64:37:85:08:8E:B7:82:00:DD:56:A5:FA:E9:A8:EC:7E:62:18:43:5E:77:4D:8C:54:9F:B8:EC"
+      ]
+    }
+  }
+]

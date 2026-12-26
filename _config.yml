@@ -1,0 +1,2 @@
+# Folders with a dot at the start are left out otherwise. This one tells Android which app may open Scan & Sign invitations
+include: [".well-known"]
